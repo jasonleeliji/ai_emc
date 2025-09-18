@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json.schemastore.org/nest-cli",
+  "collection": "@nestjs/schematics",
+  "sourceRoot": "src",
+  "compilerOptions": {
+    "deleteOutDir": true
+  },
+  "projects": {
+    "api": {
+      "type": "application",
+      "root": "src/apps/api",
+      "entryFile": "main",
+      "sourceRoot": "src/apps/api",
+      "compilerOptions": {
+        "tsConfigPath": "tsconfig.json"
+      }
+    },
+    "parser-worker": {
+      "type": "application",
+      "root": "src/apps/parser-worker",
+      "entryFile": "main",
+      "sourceRoot": "src/apps/parser-worker"
+    },
+    "asr-worker": {
+      "type": "application",
+      "root": "src/apps/asr-worker",
+      "entryFile": "main",
+      "sourceRoot": "src/apps/asr-worker"
+    },
+    "ocr-worker": {
+      "type": "application",
+      "root": "src/apps/ocr-worker",
+      "entryFile": "main",
+      "sourceRoot": "src/apps/ocr-worker"
+    },
+    "llm-worker": {
+      "type": "application",
+      "root": "src/apps/llm-worker",
+      "entryFile": "main",
+      "sourceRoot": "src/apps/llm-worker"
+    },
+    "llm-dispatch-worker": {
+      "type": "application",
+      "root": "src/apps/llm-dispatch-worker",
+      "entryFile": "main",
+      "sourceRoot": "src/apps/llm-dispatch-worker"
+    },
+    "post-processing-worker": {
+      "type": "application",
+      "root": "src/apps/post-processing-worker",
+      "entryFile": "main",
+      "sourceRoot": "src/apps/post-processing-worker"
+    }
+  }
+}
